@@ -258,7 +258,7 @@ S&P 日內區間 0.91%。**所有指數在約 10:15 回檔後穩步上升至 15:
 | JPM / GS | 324.28 / 849.23 | +0.61% / +2.25% | +0.14% / −0.19% |
 | **BRK.B** | **574.13**(Nasdaq;CNBC 573.72) | **+0.00%** | **568.17(−1.04%;CNBC −1.07%)** |
 
-**Warren Buffett 過世(CNBC 與資料組:「dozens of outlets」,B;無 Berkshire 官方新聞稿可取得):** CNBC 18:01 ET 首次發布;BRK.B 18:00 ET 的 5 分鐘棒起盤後下跌;Berkshire 市值約 $1.2 兆、現金約 $3,520 億;Abel 自 1/1 起任 CEO、Howard Buffett 自 9 月起任董事長(CNBC,B);Bessent 發文致哀稱「never bet against America」。**單一事件的來源皆為新聞轉述,請以官方公告為準。**
+**Warren Buffett 過世(CNBC 與資料組:「dozens of outlets」,B;**12/3 更正:Berkshire 官網有 12/1 正式公告(A,berkshirehathaway.com/dec0126.pdf),見 12/2 報告**):** CNBC 18:01 ET 首次發布;BRK.B 18:00 ET 的 5 分鐘棒起盤後下跌;Berkshire 市值約 $1.2 兆、現金約 $3,520 億;Abel 自 1/1 起任 CEO、Howard Buffett 自 9 月起任董事長(CNBC,B);Bessent 發文致哀稱「never bet against America」。**單一事件的來源皆為新聞轉述,請以官方公告為準。**
 
 ### 3.5 單日 ±8% 以上
 
@@ -517,5 +517,5 @@ ES 對現貨基差 +11.05 點(7,415.25 對 7,404.20);NQ 回吐與盤後科技股
 - **自算:** 漲跌幅與累計、O/H/L/C 衍生欄、紀錄距離與均線關係、成交量比、廣度(前 1,197 檔)、實質殖利率與損益兩平、曲線斜率、**聯邦資金期貨推算的 12/9 升息機率**、期貨基差。
 - **推論(非事實):** 收盤競價無賣壓與 11/30 MSCI 調整的連結、SKEW 上升反映尾端避險、利率上升主要為實質利率、ANT 上漲與 Nasdaq-100 預期資金的因果、資安股整理的原因、油價反彈與荷莫茲事件的因果。**非投資建議。**
 - **關於 Nvidia 事件:** 官方事實限於書面證詞與開場聲明、BIS 規則、S&P 與 Moody's 評等行動、國會日程公告;其餘會議內容、政府入股說法、供應鏈與走私報導為媒體轉述;**匿名消息一律標示未證實;涉及私人事務的內容不列入、不評論真偽、不點名第三方當事人。**
-- **關於 Warren Buffett 過世:** 為 CNBC 與多家媒體報導(新聞組與資料組一致),無 Berkshire 官方公告可取得;本報告僅引用市場與公司層面(BRK.B 盤後 −1.04%、CEO 接班安排);**請以官方公告確認。**
+- **關於 Warren Buffett 過世:** 為 CNBC 與多家媒體報導(新聞組與資料組一致),**(12/3 更正:Berkshire 官網有 12/1 正式公告,見 12/2 報告)**;本報告僅引用市場與公司層面(BRK.B 盤後 −1.04%、CEO 接班安排);**請以官方公告確認。**
 - **來源:** Treasury(殖利率 CSV)、TreasuryDirect(標售)、Fed 官網與 Bowman 證詞、BEA / Census / PR Newswire(ISM)、CBOE(VVIX、VIX9D、VIX3M、VIX1D)、Nasdaq 官方 API(`/info`、marketmovers、選擇權鏈、經濟日曆、extended-trading)、Yahoo Finance chart 與報價頁、CNBC(含 live blog)、Motley Fool、FXStreet、cnyes、Investing.com、Marvell 與 Okta 公司公告。
